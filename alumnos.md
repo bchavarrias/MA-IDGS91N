@@ -6,3 +6,6 @@ Blanca Chavarría
 Ivan Solorio
 Omar Molina
 Guillermo Martinez
+Judith Hernández
+Omar Molina
+Ivan Solorio
